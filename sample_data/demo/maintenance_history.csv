@@ -1,0 +1,5 @@
+date,asset_code,work_order,activity,component,finding,action,downtime_minutes
+2025-10-18,CV-MTR-002,WO-8412,preventive inspection,coupling,minor misalignment,realigned coupling,45
+2026-01-07,CV-MTR-002,WO-9128,corrective maintenance,drive-end bearing,rough rotation reported,replaced bearing and grease,180
+2026-03-14,CV-MTR-002,WO-9661,condition inspection,motor housing,temperature trend elevated,cleaned ventilation path,35
+2026-06-02,CV-MTR-002,WO-10104,preventive inspection,lubrication system,no visible leakage,grease quantity adjusted,25

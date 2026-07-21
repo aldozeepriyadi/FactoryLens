@@ -1,0 +1,5 @@
+Operator shift B report — Conveyor Motor 02
+
+At approximately 13:42 the conveyor began producing a rough, repetitive sound. Vibration felt stronger at the drive-end housing. The line continued at reduced speed for several minutes. At about 13:55 the temperature shown on the local panel was close to 90 degrees Celsius. Alarm E-104 appeared shortly before the motor stopped at approximately 14:05.
+
+No physical inspection was performed during operation. The operator reported the event to maintenance and isolated the production area according to the local handover process. The exact motor current before the stop was not recorded in this note.
